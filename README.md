@@ -57,7 +57,6 @@ Conteúdos de referência produzidos por mulheres da tecnologia e por comunidade
 💻 [Larissa de Oliveira - Tech Community](https://www.youtube.com/@larideoliiveira) <br>
 💻 [Loiane Groner](https://www.youtube.com/@loianegroner) <br>
 💻 [Natália F. Dev](https://www.youtube.com/@NataliaFDev) <br>
-💻 [Loiane Groner](https://www.youtube.com/@loianegroner) <br>
 💻 [Michelli Brito](https://www.youtube.com/c/MichelliBrito/featured) <br>
 💻 [Miriam Almeida](https://www.youtube.com/@MiriamTechCod/featured) <br>
 💻 [Peixe Babel](https://www.youtube.com/c/PeixeBabel/featured) <br>
