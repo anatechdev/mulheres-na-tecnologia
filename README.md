@@ -43,18 +43,20 @@ Conteúdos de referência produzidos por mulheres da tecnologia e por comunidade
 
 ### Canais no Youtube
 
+💻 [Adriana Saty](https://www.youtube.com/@AdrianaSaty)<br>
 💻 [Attekita Dev](https://www.youtube.com/@attekitadev)<br>
 💻 [Code By Duda](https://www.youtube.com/c/CodeByDuda) <br>
 💻 [Conecta Elas](https://www.youtube.com/@conectaelas) <br>
 💻 [De Front Com Aline](https://www.youtube.com/c/DeFrontcomAline) <br>
 💻 [dev_steph](https://www.youtube.com/@dev_steph) <br>
+💻 [Fernanda Kipper](https://www.youtube.com/@kipperdev) <br>
 💻 [Girl Coding](https://www.youtube.com/c/GirlCoding)<br>
 💻 [Jakeliny Gracielly](https://www.youtube.com/c/JakelinyGracielly)<br>
 💻 [Kamila code](https://www.youtube.com/@Kamilacode) <br>
 💻 [Lais Frigerio](https://www.youtube.com/@laisfrigerio) <br>
 💻 [Larissa de Oliveira - Tech Community](https://www.youtube.com/@larideoliiveira) <br>
-💻 [Natália F. Dev](https://www.youtube.com/@NataliaFDev) <br>
 💻 [Loiane Groner](https://www.youtube.com/@loianegroner) <br>
+💻 [Natália F. Dev](https://www.youtube.com/@NataliaFDev) <br>
 💻 [Michelli Brito](https://www.youtube.com/c/MichelliBrito/featured) <br>
 💻 [Miriam Almeida](https://www.youtube.com/@MiriamTechCod/featured) <br>
 💻 [Peixe Babel](https://www.youtube.com/c/PeixeBabel/featured) <br>
@@ -131,6 +133,7 @@ Conteúdos de referência produzidos por mulheres da tecnologia e por comunidade
 :computer: [Brazilians in Tech](https://www.novo.braziliansintech.com/) <br>
 :computer: [Meninas Digitais](https://meninas.sbc.org.br/) <br>
 :computer: [Meninas in tech](https://www.flyeducacao.org/inscricao-meninas-in-tech) <br>
+:computer: [PretaLab](https://www.pretalab.com/) <br>
 :computer: [PrograMaria](https://www.programaria.org/) <br>
 
 ### Livros e e-books
